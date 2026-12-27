@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://share.gemini.google/NCPSa3jJNx3N" alt="Vansh Shetty Banner" width="100%" />
+  <img src="Gemini_Generated_Image_43e7db251b86f0bf.pngN" alt="Vansh Shetty Banner" width="100%" />
 </p>
 
 <br>
