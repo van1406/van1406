@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Vansh Shetty Banner" width="100%" />
+  <img src="https://share.gemini.google/NCPSa3jJNx3N" alt="Vansh Shetty Banner" width="100%" />
 </p>
 
 <br>
@@ -10,9 +10,9 @@
 
 I'm a developer who loves turning ideas into reality through code—focused on **web development**, **prompt engineering**, and **game development**, while exploring new technologies and AI tools.
 
-* 💻 Building with **Modern Web Tech**
-* 🎮 Passionate about **Game Development**
-* ⚙️ Exploring **AI Tools & Innovation**
+- 💻 Building with **Modern Web Tech**
+- 🎮 Passionate about **Game Development**
+- ⚙️ Exploring **AI Tools & Innovation**
 
 ---
 
