@@ -1,7 +1,5 @@
-<!-- PART 1: YOUR EXISTING BANNER -->
-<p align="center">
-  <img src="./assets/banner.jpg" alt="Vansh Shetty Header" width="100%" />
-</p>
+<!-- PASTE OR DRAG-AND-DROP YOUR BANNER IMAGE ON THE LINE BELOW, THEN DELETE THIS COMMENT -->
+
 
 ---
 
